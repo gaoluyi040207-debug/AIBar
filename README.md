@@ -6,6 +6,7 @@
 
 **A floating, native macOS window for ChatGPT, Claude, Gemini and Perplexity — using your own accounts.**
 
+[![Build](https://github.com/gaoluyi040207-debug/AIBar/actions/workflows/build.yml/badge.svg)](https://github.com/gaoluyi040207-debug/AIBar/actions/workflows/build.yml)
 ![macOS 26+](https://img.shields.io/badge/macOS-26%2B-black?logo=apple)
 ![Swift 6.2](https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
